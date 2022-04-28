@@ -44,12 +44,12 @@ We will only keep your data as long as we need it for the purpose(s) for which i
 
 Your data will only be stored in the UK.
 
-### The steps we take to secure your data include:
+## The steps we take to secure your data include:
 
 Enhanced internet security and firewalls are used
 We have access restrictions in place at our office
 
-### Accessing Your Data
+## Accessing Your Data
 You are entitled to make a Subject Access Request under the GDPR.  This means that you may request a copy of any personal data we hold about you, free of charge. We will provide any or all information in response to your request if you email us at office@jobajuba.com
 
 ## Contact Details
