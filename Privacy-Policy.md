@@ -24,7 +24,7 @@ to prevent us from processing the data further
 to object to us using the data for particular purposes
 We provide contact details at the end of this Policy for you to use if you have any complaint about our processing of your personal data. If you are not satisfied with the way we deal with this issue, you have the right to lodge a complaint with the Information Commissioner’s Office (ICO), which is the body in charge of supervising personal data use in the UK.
 
-## ### What data do we collect?
+## What data do we collect?
 If you communicate with us by e-mail, we will collect your name and e-mail address and any other content that you send to us in the body of the mail.
 
 We may monitor the use of this website and record your email address and/or IP address. This information is collected for our internal purposes only and shall not be disclosed to any other organisation except as required by law. We may use “cookies” to collect this information and track your use of this website. You can view our “cookie” policy on this website. If you do not agree you can choose to not receive a cookie file by enabling your web browser to refuse cookies or to prompt you before you accept a cookie.
