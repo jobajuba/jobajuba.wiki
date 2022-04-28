@@ -8,10 +8,10 @@ Jobajuba Digital Studio (“we”, “our”, “us”) respects your privacy. W
 
 Please read this Privacy Policy carefully, and ensure you understand it.  When you first use our Site, this is taken to be agreement to this Policy. If you do not accept the Policy, then you should stop using the Site immediately.
 
-## ### Who we are
+## Who we are
 The Site is owned and operated by Jobajuba Digital Studio, Kemp House, 152 - 160 City Road London, EC1V 2NX
 
-## ### Your rights
+## Your rights
 You have certain rights as a data subject under the General Data Protection Regulation (GDPR), which governs the collection, processing and disposal of personal data by organisations such as ours.
 
 ### In relation to personal data about you, you have the right:
