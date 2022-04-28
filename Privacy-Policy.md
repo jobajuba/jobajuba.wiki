@@ -1,8 +1,8 @@
->Jobajuba Digital Studio is committed to safeguarding your privacy. Contact us at if you have any questions or problems regarding the use of your Personal Data and we will gladly assist you.
+`Jobajuba Digital Studio is committed to safeguarding your privacy. Contact us at if you have any questions or problems regarding the use of your Personal Data and we will gladly assist you.
 
->By using this site or/and our services, you consent to the Processing of your Personal Data as described in this Privacy Policy.
+By using this site or/and our services, you consent to the Processing of your Personal Data as described in this Privacy Policy.
 
->This Policy governs the use of personal data which you provide to us via our website. Personal data is any or all data relating to a natural person who is identified, or can be identified, from the data.
+This Policy governs the use of personal data which you provide to us via our website. Personal data is any or all data relating to a natural person who is identified, or can be identified, from the data.`
 
 Jobajuba Digital Studio (“we”, “our”, “us”) respects your privacy. We understand that how your personal data is used and shared online matters to you, and we take the privacy of those who visit our website (“the Site”) very seriously. We will not collect any data other than when you contact us, and we will always process that data in compliance with the law. Our site may contain links to other sites, and be aware that if you choose to click on those links, your data may be processed by other organisations hosting those sites. We cannot control or monitor this, and you should have regard to their Privacy Policies.
 
