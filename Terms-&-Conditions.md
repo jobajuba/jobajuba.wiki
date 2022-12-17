@@ -1,4 +1,4 @@
->This complete website and all its contents text, images and photos is the copyright of Jobajuba Digital Studio and may not be reproduced without our written permission. All rights reserved. Any person or company undertaking the services of Jobajuba Digital Studio agrees to the terms and conditions as laid out here.
+>JOBAJUBA.COM and all its contents text, images and photos is the copyright of Jobajuba Digital Studio and may not be reproduced without our written permission. All rights reserved. Any person or company undertaking the services of Jobajuba Digital Studio agrees to the terms and conditions as laid out here.
 
 ## Jobajuba Digital Studio Terms and Conditions of Business
 
